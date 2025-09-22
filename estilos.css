@@ -1,0 +1,38 @@
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 20px;
+    margin: 40px;
+    flex-wrap: wrap;
+}
+header img{
+    height: 110px;
+    width: 170px;
+}
+.menu{
+    display: flex;
+    gap: 100px;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+nav ul li{
+    display: flex;
+    list-style-type: none;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    color: gray;
+}
+nav ul li:hover{
+ transform: scale(1.1);    
+ color: #000000;
+}
+.iconos{
+    display: flex;
+    gap: 30px;
+    flex-direction: row;
+    justify-content: right;
+    flex-wrap: wrap;
+}
